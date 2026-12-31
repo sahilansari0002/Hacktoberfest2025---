@@ -1,3 +1,18 @@
+<a name="overview"></a>
+<img src=".github/project-guide.svg" width="100%" alt="Hacktoberfest · Contributor guide · HTML · Git · Markdown">
+
+<p align="center"><a href="https://github.com/avinash201199/Hacktoberfest2025"><strong>Upstream ↗</strong></a> &nbsp; ✦ &nbsp; <a href="CONTRIBUTING.md"><strong>Contributing</strong></a> &nbsp; ✦ &nbsp; <a href="LICENSE"><strong>License</strong></a></p>
+
+**Hacktoberfest** · A beginner guide combines a web landing page with checklists for preparing and troubleshooting contributions.
+
+| Explore | What to look for |
+| :--- | :--- |
+| [`index.html`](index.html) | Explore the guide homepage. |
+| [`GitWorkflowGuide.md`](GitWorkflowGuide.md) | Follow the branch and commit workflow. |
+| [`ContributionChecklist.md`](ContributionChecklist.md) | Review the submission checklist. |
+
+---
+
 # 🌍 Hacktoberfest 2025 – Beginner’s Guide, Rewards & Repositories
 
 [Join WhatsApp channel for any doubts](https://chat.whatsapp.com/BfBWJhy4xj3CJFSGE2qBrL)
